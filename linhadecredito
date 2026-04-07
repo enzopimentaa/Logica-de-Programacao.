@@ -27,6 +27,6 @@ System.out.println("Parabens, o Senhor tem: " + saldoMedio*0.3 + " de credito di
 } else {
 
 System.out.println("Parabens, o Senhor tem: " + saldoMedio*0.4 + " de credito disponivel");
-}
-}	
+    }
+  }	
 }
