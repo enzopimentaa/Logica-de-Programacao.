@@ -1,0 +1,15 @@
+package teste2;
+import java.util.Scanner;
+public class loop {
+
+	public static void main(String[] args) {
+		int n, cont= 1;
+		Scanner scan = new Scanner(System.in);
+		System.out.println("Escreva um numero qualquer: ");
+		n = scan.nextInt();
+		while (cont <= n) {
+			System.out.println("Mostre:" + cont);
+			cont++;
+		}
+	}
+}
