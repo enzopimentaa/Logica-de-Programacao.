@@ -1,0 +1,29 @@
+package teste2;
+import java.util.Scanner;
+public class bodasdecasamento {
+
+	public static void main(String[] args) {
+		int bodas;
+		Scanner scan = new Scanner(System.in);
+		System.out.println("Escreva a quanto tempo está casado:");
+		bodas = scan.nextInt();
+		switch (bodas) {
+		case 1: System.out.println("Bodas de Papel");
+		break;
+		case 10: System.out.println("Bodas de Estanho");
+		break; 
+		case 20: System.out.println("Bodas de Porcelana");
+		break;
+		case 30: System.out.println("Bodas de Pérola");
+		break;
+		case 40: System.out.println("Bodas de Esmeralda");
+		break;
+		case 50: System.out.println("Bodas de Ouro");
+		break;
+		default: System.out.println("Não sabemos informar");
+		break;
+		}
+		scan.close();
+		
+		}
+	}
