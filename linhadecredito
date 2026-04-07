@@ -1,0 +1,32 @@
+package teste2;
+import java.util.Scanner;
+public class linhadecredito {
+
+public static void main(String[] args) {
+
+double saldoMedio;
+
+Scanner scan = new Scanner(System.in);
+
+System.out.println("Escreva seu Saldo medio para que possamos fazer a analise da sua linha de credito:");
+
+saldoMedio = scan.nextDouble();
+
+if (saldoMedio>0 && saldoMedio<200) {
+
+System.out.println("Infelizmente, nenhum credito foi concedido!");
+
+} else if (saldoMedio<=200.01 && saldoMedio>400) {
+
+System.out.println("Parabens, o Senhor tem: " + saldoMedio*0.2 + " de credito disponivel");
+
+} else if (400.01<600) {
+
+System.out.println("Parabens, o Senhor tem: " + saldoMedio*0.3 + " de credito disponivel");
+
+} else {
+
+System.out.println("Parabens, o Senhor tem: " + saldoMedio*0.4 + " de credito disponivel");
+}
+}	
+}
